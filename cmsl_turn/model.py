@@ -1,4 +1,3 @@
-"""The EA-VQ-SeqAE v004b encoder, event pooling, quantizer and decoder."""
 
 from dataclasses import dataclass
 
